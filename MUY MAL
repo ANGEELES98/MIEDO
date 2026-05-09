@@ -1,0 +1,420 @@
+<html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal de Prácticas</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:white;
+}
+
+/* BARRA SUPERIOR */
+.marquesina{
+    background:green;
+    color:white;
+    padding:15px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+/* CONTENEDOR */
+.container{
+    display:flex;
+    height:calc(100vh - 60px);
+    padding:20px;
+}
+
+/* MENÚ */
+.menu{
+    width:220px;
+    background:green;
+    padding:20px;
+}
+
+.menu h2{
+    color:white;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.menu button{
+    width:100%;
+    padding:15px;
+    margin-bottom:10px;
+    border:none;
+    background:#0a5f0a;
+    color:white;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.menu button:hover{
+    background:#1db31d;
+}
+
+/* CONTENIDO */
+.content{
+    flex:1;
+    padding:30px;
+    overflow-y:auto;
+}
+
+/* TARJETAS */
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    display:none;
+    margin-bottom:20px;
+}
+
+h1{
+    color:green;
+    margin-bottom:20px;
+}
+
+/* FORMULARIO */
+.formulario{
+    display:flex;
+    gap:20px;
+}
+
+.left{
+    flex:1;
+}
+
+.right{
+    width:300px;
+    text-align:center;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin-top:12px;
+    border:1px solid gray;
+    border-radius:8px;
+}
+
+textarea{
+    height:180px;
+    resize:none;
+}
+
+/* IMAGEN */
+.preview{
+    width:100%;
+    height:250px;
+    margin-top:15px;
+    border-radius:10px;
+    object-fit:cover;
+    border:2px solid green;
+}
+
+/* BOTÓN */
+.guardar{
+    width:100%;
+    padding:14px;
+    margin-top:15px;
+    border:none;
+    background:green;
+    color:white;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.guardar:hover{
+    background:#0a5f0a;
+}
+
+</style>
+</head>
+
+<body>
+
+<marquee class="marquesina">
+    ANGELES SACRETH MARTINEZ RAMIREZ
+</marquee>
+
+<div class="container">
+
+    <!-- MENÚ -->
+    <div class="menu">
+
+        <h2>Prácticas</h2>
+
+        <button onclick="mostrar('p1')">Práctica 1</button>
+        <button onclick="mostrar('p2')">Práctica 2</button>
+        <button onclick="mostrar('p3')">Práctica 3</button>
+        <button onclick="mostrar('p4')">Práctica 4</button>
+        <button onclick="mostrar('p5')">Práctica 5</button>
+        <button onclick="mostrar('p6')">Práctica 6</button>
+
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="content">
+
+        <!-- PRACTICA 1 -->
+        <div class="card" id="p1">
+
+            <h1>Práctica 1</h1>
+
+            <div class="formulario">
+
+                <div class="left">
+
+                    <input type="text" placeholder="MANEJO DE TEXTO">
+
+                    <textarea placeholder="Escribe aquí tu reporte..."></textarea>
+
+                    <button class="guardar">
+                        Guardar práctica
+                    </button>
+
+                </div>
+
+                <div class="right">
+
+                    <!-- RUTA DE IMAGEN -->
+                    <img src="imagenes/texto.jpg" class="preview">
+
+                    <input type="file"
+                    accept="image/*"
+                    onchange="mostrarImagen(event,'img1')">
+
+                    <img id="img1" class="preview" style="display:none;">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRACTICA 2 -->
+        <div class="card" id="p2">
+
+            <h1>Práctica 2</h1>
+
+            <div class="formulario">
+
+                <div class="left">
+
+                    <input type="text" placeholder="TABLAS">
+
+                   <textarea placeholder="En esta práctica se realizó la creación de diferentes tablas en HTML, utilizando etiquetas como <table>, `<tr>`, <td> y <th>. Se elaboraron tablas simples, con bordes, encabezados y separación entre celdas para mostrar distintas formas de organización de información en una página web."></textarea>
+
+                    <button class="guardar">
+                        Guardar práctica
+                    </button>
+
+                </div>
+
+                <div class="right">
+
+                    <!-- RUTA DE IMAGEN -->
+                    <img src="imagenes/tablas.jpg" class="preview">
+
+                    <input type="file"
+                    accept="image/*"
+                    onchange="mostrarImagen(event,'img2')">
+
+                    <img id="img2" class="preview" style="display:none;">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRACTICA 3 -->
+        <div class="card" id="p3">
+
+            <h1>Práctica 3</h1>
+
+            <div class="formulario">
+
+                <div class="left">
+
+                    <input type="text" placeholder="LISTAS">
+
+                    <textarea placeholder="Escribe aquí tu reporte..."></textarea>
+
+                    <button class="guardar">
+                        Guardar práctica
+                    </button>
+
+                </div>
+
+                <div class="right">
+
+                    <!-- RUTA DE IMAGEN -->
+                    <img src="imagenes/listas.jpg" class="preview">
+
+                    <input type="file"
+                    accept="image/*"
+                    onchange="mostrarImagen(event,'img3')">
+
+                    <img id="img3" class="preview" style="display:none;">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRACTICA 4 -->
+        <div class="card" id="p4">
+
+            <h1>Práctica 4</h1>
+
+            <div class="formulario">
+
+                <div class="left">
+
+                    <input type="text" placeholder="FORMULARIOS">
+
+                    <textarea placeholder="Escribe aquí tu reporte..."></textarea>
+
+                    <button class="guardar">
+                        Guardar práctica
+                    </button>
+
+                </div>
+
+                <div class="right">
+
+                    <!-- RUTA DE IMAGEN -->
+                   <img src="https://i.imgur.com/ejemplo.jpg" width="300">           
+                    <img id="img4" class="preview" style="display:none;">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRACTICA 5 -->
+        <div class="card" id="p5">
+
+            <h1>Práctica 5</h1>
+
+            <div class="formulario">
+
+                <div class="left">
+
+                    <input type="text" placeholder="USO DE HERRAMIENTAS WEB">
+
+                    <textarea placeholder="Se elaboró una página web básica utilizando HTML para crear la estructura y CSS para darle diseño y estilo.
+            Se agregó un menú lateral con distintas opciones, títulos y texto informativo, además de aplicar colores, tamaños y posiciones para mejorar la                                 presentación visual y aprender el funcionamiento básico del diseño web.
+"></textarea>
+
+                    <button class="guardar">
+                        Guardar práctica
+                    </button>
+
+                </div>
+
+                <div class="right">
+
+                    <!-- RUTA DE IMAGEN -->
+                    <img src="imagenes/web.jpg" class="preview">
+
+                   
+                    <img id="img5" class="preview" style="display:none;">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRACTICA 6 -->
+        <div class="card" id="p6">
+
+            <h1>Práctica 6</h1>
+
+            <div class="formulario">
+
+                <div class="left">
+
+                    <input type="text" placeholder="PÁGINA CSS">
+
+                    <textarea placeholder="En esta práctica se realizó el diseño de una página web en HTML utilizando marcos o
+                     divisiones para organizar el contenido, agregando hipervínculos, títulos, texto y un pie de página."></textarea>
+
+                    <button class="guardar">
+                        Guardar práctica
+                    </button>
+
+                </div>
+
+                <div class="right">
+
+                    <!-- RUTA DE IMAGEN -->
+                    <img src="imagenes/css.jpg" class="preview">
+
+                    
+                    <img id="img6" class="preview" style="display:none;">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function mostrar(id){
+
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(function(card){
+        card.style.display = "none";
+    });
+
+    document.getElementById(id).style.display = "block";
+}
+
+function mostrarImagen(event,idImagen){
+
+    let archivo = event.target.files[0];
+
+    if(archivo){
+
+        let lector = new FileReader();
+
+        lector.onload = function(e){
+
+            let imagen = document.getElementById(idImagen);
+
+            imagen.src = e.target.result;
+            imagen.style.display = "block";
+        }
+
+        lector.readAsDataURL(archivo);
+    }
+}
+
+document.getElementById("p1").style.display = "block";
+
+</script>
+
+</body>
+</html>
